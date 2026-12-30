@@ -2,6 +2,7 @@
 layout: post
 title: "Why Portolan: Easy to Publish"
 date: 2026-12-16
+source: portolan
 image: /assets/img/posts/why-portolan-easy-to-publish/social-card.jpg
 ---
 

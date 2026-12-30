@@ -2,6 +2,7 @@
 layout: post
 title: "Building Portolan: FIRMS Mirror"
 date: 2026-10-13
+source: portolan
 image: /assets/img/posts/building-portolan-firms-mirror/social-card.jpg
 ---
 

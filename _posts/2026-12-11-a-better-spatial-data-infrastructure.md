@@ -2,6 +2,7 @@
 layout: post
 title: "A Better Spatial Data Infrastructure"
 date: 2026-12-11
+source: portolan
 image: /assets/img/posts/a-better-spatial-data-infrastructure/social-card.jpg
 ---
 

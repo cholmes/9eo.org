@@ -2,6 +2,7 @@
 layout: post
 title: "Building Portolan: TriMet Mirror"
 date: 2026-09-16
+source: portolan
 image: /assets/img/posts/building-portolan-trimet-mirror/social-card.jpg
 ---
 

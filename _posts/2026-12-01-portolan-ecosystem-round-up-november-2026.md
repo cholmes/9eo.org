@@ -2,6 +2,7 @@
 layout: post
 title: "Portolan Ecosystem Round-Up: November 2026"
 date: 2026-12-01
+source: portolan
 image: /assets/img/posts/portolan-ecosystem-round-up-november-2026/social-card.jpg
 ---
 
